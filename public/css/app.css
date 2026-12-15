@@ -1,0 +1,42 @@
+:root{--cream:#F3F0EA;--paper:#FBF9F5;--green:#2B3016;--wine:#6B1320;--ink:#1E1D1A;--line:#CFC8BA;--muted:#6f6a5f}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
+a{color:var(--wine)}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.btn-green{background:var(--green);color:#fff;border:1px solid var(--green);border-radius:0;letter-spacing:.04em;font-weight:600}
+.btn-green:hover{background:#1c200d;color:#fff}
+.btn-line{border:1px solid var(--green);color:var(--green);border-radius:0;background:transparent;font-weight:600}
+.btn-line:hover{background:var(--green);color:#fff}
+.form-control,.form-select{border-radius:0;border-color:var(--line);background:var(--paper)}
+.form-control:focus,.form-select:focus{border-color:var(--green);box-shadow:0 0 0 .2rem rgba(43,48,22,.15)}
+
+/* public */
+.pub-nav{background:var(--ink);position:sticky;top:0;z-index:20}
+.pub-nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.85rem;letter-spacing:.08em}
+.hero{min-height:62vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.6)),url('../images/hero.jpg') center/cover;color:#fff;display:flex;align-items:flex-end}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);letter-spacing:.06em;margin:0}
+.chip{display:inline-block;padding:.45rem 1rem;border:1px dashed var(--green);color:var(--green);text-decoration:none;font-weight:600;font-size:.85rem}
+.chip.active,.chip:hover{background:var(--green);color:#fff;border-style:solid}
+.dessert-card{text-decoration:none;color:var(--ink);display:block;cursor:pointer;background:none;border:0;text-align:left;padding:0;width:100%}
+.dessert-card .thumb{aspect-ratio:1/1;overflow:hidden;background:#e6e1d6}
+.dessert-card img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.dessert-card:hover img{transform:scale(1.04)}
+.dessert-card .name{font-weight:600;text-transform:uppercase;font-size:.95rem;line-height:1.35}
+.price{font-family:'Playfair Display',serif;font-weight:700;color:var(--wine)}
+.pub-footer{background:var(--ink);color:#bdb7aa;font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.dessert-card img{transition:none}}
+
+/* login */
+.login-wrap{min-height:100vh;display:grid;place-items:center;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('../images/hero.jpg') center/cover;padding:1rem}
+.login-card{background:rgba(251,249,245,.96);padding:2rem;width:100%;max-width:400px;border-top:4px solid var(--wine)}
+
+/* admin */
+.sidebar{width:240px;background:var(--green);color:#e8e5d8;min-height:100vh;position:fixed;inset:0 auto 0 0;z-index:30;transition:transform .25s}
+.sidebar a{color:#e8e5d8;text-decoration:none;display:block;padding:.7rem 1.25rem;font-weight:500}
+.sidebar a.active,.sidebar a:hover{background:rgba(255,255,255,.1);border-left:3px solid #fff}
+.admin-main{margin-left:240px}
+.admin-top{background:var(--paper);border-bottom:1px solid var(--line)}
+.panel{background:var(--paper);border:1px solid var(--line);padding:1.5rem}
+.table thead th{background:var(--green);color:#fff;font-weight:600;border:0}
+.thumb-sm{width:56px;height:56px;object-fit:cover}
+@media(max-width:991px){.sidebar{transform:translateX(-100%)}.sidebar.open{transform:none}.admin-main{margin-left:0}}
