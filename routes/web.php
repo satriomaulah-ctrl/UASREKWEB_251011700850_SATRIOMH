@@ -21,3 +21,12 @@ Route::middleware('auth')->group(function () {
         Route::resource('dessert', DessertController::class);
     });
 });
+Route::get('/storage/desserts/{file}', function ($file) {
+    $file = basename($file);
+    foreach ([storage_path("app/public/desserts/{$file}"), database_path("seeders/images/{$file}")] as $path) {
+        if (is_file($path)) {
+            return response()->file($path);
+        }
+    }
+    abort(404);
+});
