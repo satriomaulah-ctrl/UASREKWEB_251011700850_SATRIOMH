@@ -27,7 +27,7 @@
         <tr>
             <td>{{ $loop->iteration }}</td>
             <td>D{{ str_pad($d->id_dessert, 3, '0', STR_PAD_LEFT) }}</td>
-            <td>@if(file_exists(storage_path('app/public/'.$d->gambar)))<img src="{{ storage_path('app/public/'.$d->gambar) }}">@endif</td>
+            <td>@if(file_exists(public_path('images/'.$d->gambar)))<img src="{{ public_path('images/'.$d->gambar) }}">@endif</td>
             <td>{{ $d->nama_dessert }}</td>
             <td>{{ $d->komposisi }}</td>
             <td>{{ $d->kategori }}</td>

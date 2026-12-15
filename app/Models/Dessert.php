@@ -15,7 +15,7 @@ class Dessert extends Model
 
     public function getGambarUrlAttribute(): string
     {
-        return asset('storage/' . $this->gambar);
+        return asset('images/' . $this->gambar);
     }
 
     public function getHargaRupiahAttribute(): string
